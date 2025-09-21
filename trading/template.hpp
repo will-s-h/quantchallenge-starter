@@ -3,10 +3,12 @@
 *
 * Algorithmic strategy template
 */
+#pragma once
 
 #include <cstdint>
 #include <optional>
 #include <string>
+#include <iostream>
 
 enum class Side { buy = 0, sell = 1 };
 enum class Ticker : std::uint8_t { TEAM_A = 0 }; // NOLINT
@@ -49,7 +51,9 @@ bool cancel_order(Ticker ticker, std::int64_t order_id);
 
 // Prints log, viewable in the sandbox after 5mins. Might help for debugging
 // DO NOT USE std::cout. Your code will not work
-void println(const std::string &text);
+void println(const std::string &text) {
+  std::cout << text << '\n';
+};
 
 class Strategy {
 public:
