@@ -5,12 +5,12 @@
 #include <string>
 #include <sstream>
 #include <memory>
-#include "template.hpp"
 #include "Events/Event.hpp"
 #include "Events/GameChange.hpp"
 #include "Events/OrderBookChange.hpp"
 #include "Events/TradeChange.hpp"
 #include "StrategiesOrchestrator.hpp"
+#include "Strategies/Strategy.hpp"
 
 std::istream& operator>>( std::istream& is, Ticker& i )
 {
